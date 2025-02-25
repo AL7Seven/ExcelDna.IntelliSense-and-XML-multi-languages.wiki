@@ -38,7 +38,7 @@ So, when you create your XML file do not forget to add this.
 ***
 # How it works:
 
-After you did create your XML files ...
+After you did create your XML files per country ...
 
 1. Load the module _**SetCountry.bas**_ into your programme. 
 2. You can call the `Sub SetLang(ForceLang:="1033")` (_from Sub Workbook_Open of XLAM file -or from somewhere else-_)
