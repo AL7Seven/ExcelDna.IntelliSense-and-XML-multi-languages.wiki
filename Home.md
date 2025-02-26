@@ -1,4 +1,18 @@
 
+# How it works:
+
+After you did create your XML files per country ...
+
+1. Load the module _**SetCountry.bas**_ into your programme. 
+2. You may call the `Sub SetLang(ForceLang:="1033")` (_from Sub Workbook_Open of XLAM file -or from somewhere else-_)
+	* By default Excel language is the language but you may force which one you want using the country code you want:  `Call SetLang("1033")`
+ 	* The `Call SetLang("1033")` can be, for example, from the `Sub Workbook_Open` of your MS Office (Excel XLAM file or else)
+3. That's it. Check!
+
+_Remember: If you don't force the language, by default it will be the language used by MS Office._
+
+***
+
 # FILE NAMING:
 
 All is based on XML files.
@@ -36,16 +50,7 @@ Write it between the closing function information `\</Function></FunctionInfo\>`
 So, when you create your XML file do not forget to add this.
 
 ***
-# How it works:
 
-After you did create your XML files per country ...
-
-1. Load the module _**SetCountry.bas**_ into your programme. 
-2. You can call the `Sub SetLang(ForceLang:="1033")` (_from Sub Workbook_Open of XLAM file -or from somewhere else-_)
-	* By default Excel language is the language but you may force which one you want using the country code you want.  `Call SetLang("1033")` 
-3. That's it. Check!
-
-***
 # The general concept schema is:
 
 ![Mecanism Schema](https://github.com/user-attachments/assets/21ab69be-3b59-49c0-a22f-52f3165e22df)
